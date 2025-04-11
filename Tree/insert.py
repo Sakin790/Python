@@ -30,11 +30,6 @@ class Solution(object):
                current=current.right
         return False
     
-    def inorder(self): # left root right
-        result=[]
-        self.rinoder(self.root,result)
-        return result
-    
         
             
         
