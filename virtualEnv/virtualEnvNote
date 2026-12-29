@@ -1,3 +1,12 @@
-uv venv my-env
-source .venv/bin/activate.fish
-deactivate
+uv init my-adk-project
+cd my-adk-project
+uv python pin 3.12
+uv add google-adk
+
+
+
+uv run adk create my_agent
+
+uv run adk run my_agent
+
+uv run adk run my_agent
