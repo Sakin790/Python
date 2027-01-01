@@ -1,3 +1,3 @@
-from aronnok import *
+from mountain import log
 
-print(add(1,2))
+log()
