@@ -1,3 +1,3 @@
-import aronnok
+from aronnok import *
 
-print(aronnok.PI)
+print(add(1,2))
