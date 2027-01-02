@@ -7,7 +7,7 @@ def get(topic:str)->dict:
     """return short note aboout given topic"""
     return{
         "topic":topic,
-        status:"ready"
+        "status":"ready",
     }
 
 root_agent = Agent(
